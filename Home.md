@@ -7,7 +7,9 @@ Services:
 * CLI
 * Jupyter Notebook
 * RStudio
-* Python
-* R
+* Python and PIP
+* R and CRAN
 * OSM Map Server
 * Dashboards
+* databases: Postgres, elastic, oracle, MySQL
+* ELT tools - need to investigate further
